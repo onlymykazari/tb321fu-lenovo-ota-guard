@@ -1,0 +1,6 @@
+id=tb321fu_ota_guard
+name=Lenovo OTA Guard (TB321FU)
+version=1.0
+versionCode=1
+author=onlymykazari
+description=Freeze only com.lenovo.ota (user 0) at boot. Tap Action to pause/resume. No /system, hosts, or network changes.
